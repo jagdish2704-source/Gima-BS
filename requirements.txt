@@ -1,0 +1,4 @@
+streamlit==1.52.1
+openpyxl
+pandas
+bcrypt==5.0.0
