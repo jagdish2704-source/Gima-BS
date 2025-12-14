@@ -43,3 +43,4 @@ If deploying to Streamlit Cloud:
 1. Push this repository to GitHub.
 2. Connect your GitHub repository to Streamlit Cloud.
 3. **Important**: The SQLite database (`users.db`) will be reset every time the app restarts or redeploys on Streamlit Cloud. For persistent data in production, reliable external storage (like AWS RDS, Google Firestore, or Streamlit Secrets for simple credentials) is recommended instead of a local file-based DB.
+
